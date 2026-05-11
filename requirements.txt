@@ -1,0 +1,6 @@
+streamlit
+requests
+groq
+python-dotenv
+markdown2
+weasyprint
